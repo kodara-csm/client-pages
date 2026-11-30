@@ -284,3 +284,11 @@ h2{text-align:center;font-size:36px;line-height:1.2;margin:0 0 34px}
 
 .signin{margin:10px 0 0;font-size:15px}
 .signin a{color:inherit;font-weight:700;text-decoration:underline}
+
+/* Nov 29 2026: store links on book cards, clickable depth cards, footer video links */
+.card .links a.alt{font-weight:400;font-size:14px;color:var(--dim)}
+a.card{text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+a.card:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(43,36,22,.08)}
+a.card .see{margin-top:auto;font-weight:700;font-size:15px;color:var(--gold-d)}
+a.card:hover .see{text-decoration:underline}
+.site-footer .fsub{display:block;margin:14px 0 2px;color:#F6E7BF;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
