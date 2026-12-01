@@ -292,3 +292,24 @@ a.card:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(43,36,22,.08)}
 a.card .see{margin-top:auto;font-weight:700;font-size:15px;color:var(--gold-d)}
 a.card:hover .see{text-decoration:underline}
 .site-footer .fsub{display:block;margin:14px 0 2px;color:#F6E7BF;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+/* split hero: welcome video left, logo right (call 2026-12-01) */
+.hero.split{text-align:center;padding:48px 0 52px}
+.hgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+.hero.split .hvid{text-align:left}
+.hero.split .hvid .start-tag{display:inline-block;margin:0 0 12px;background:var(--gold);color:#fff;border-radius:999px;padding:6px 16px;font:700 14px/1.3 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.hero.split img{width:120px;height:120px}
+.hero.split h1{font-size:42px}
+.hero.split p.sub{font-size:20px}
+.sgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:start;margin-top:8px}
+.path-steps{margin:0;padding:0;list-style:none;counter-reset:st}
+.path-steps li{counter-increment:st;position:relative;padding:0 0 22px 56px}
+.path-steps li::before{content:counter(st);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font:700 20px/40px Arial,sans-serif;text-align:center}
+.path-steps b{display:block;font-size:20px;margin-bottom:2px}
+.path-steps span{display:block;color:var(--dim)}
+.path-steps .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media (max-width:760px){
+  .hgrid,.sgrid{grid-template-columns:1fr;gap:28px}
+  .hero.split .hvid{text-align:center}
+  .hero.split h1{font-size:32px}
+}
