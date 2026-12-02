@@ -313,3 +313,7 @@ a.card:hover .see{text-decoration:underline}
   .hero.split .hvid{text-align:center}
   .hero.split h1{font-size:32px}
 }
+
+/* FAITH caption under the tagline in the hero brand column (#2607) */
+.hbrand .hcap{display:block;max-width:470px;margin:-12px auto 26px;text-align:left;border-left:6px solid var(--gold);background:rgba(255,255,255,.6);border-radius:10px;padding:8px 12px;font-size:14px;line-height:1.35}
+.hbrand .hcap small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
