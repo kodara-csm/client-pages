@@ -317,3 +317,17 @@ a.card:hover .see{text-decoration:underline}
 /* FAITH caption under the tagline in the hero brand column (#2607) */
 .hbrand .hcap{display:block;max-width:470px;margin:-12px auto 26px;text-align:left;border-left:6px solid var(--gold);background:rgba(255,255,255,.6);border-radius:10px;padding:8px 12px;font-size:14px;line-height:1.35}
 .hbrand .hcap small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
+
+/* Terms of Use and Privacy Notice pages */
+.legal-doc{font-size:17px;line-height:1.6}
+.legal-doc h2{font-size:24px;margin:34px 0 12px}
+.legal-doc h2:first-child{margin-top:0}
+.legal-doc p{margin:0 0 14px}
+.legal-doc ul{margin:0 0 16px;padding-left:22px}
+.legal-doc li{margin:0 0 6px}
+.legal-doc hr{border:0;border-top:1px solid #e6dcc6;margin:28px 0}
+.legal-doc .tscroll{overflow-x:auto;margin:0 0 18px}
+.legal-doc table{border-collapse:collapse;width:100%;font-size:15px}
+.legal-doc th,.legal-doc td{border:1px solid #e0d4b8;padding:8px 10px;text-align:left;vertical-align:top}
+.legal-doc th{background:#f3ebda}
+.legal-doc h2{text-align:left}
