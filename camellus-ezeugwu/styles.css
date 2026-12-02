@@ -331,3 +331,8 @@ a.card:hover .see{text-decoration:underline}
 .legal-doc th,.legal-doc td{border:1px solid #e0d4b8;padding:8px 10px;text-align:left;vertical-align:top}
 .legal-doc th{background:#f3ebda}
 .legal-doc h2{text-align:left}
+
+/* Home hero as one centered column: welcome video under FAITH's message, above the buttons (#2620) */
+.hgrid.one{grid-template-columns:1fr;max-width:780px;margin:0 auto}
+.hgrid.one .hvid{text-align:center;max-width:720px;margin:0 auto 30px}
+.hgrid.one .hbrand .hcap{margin-bottom:22px}
