@@ -4,3 +4,8 @@
   --accent:#1d5fd6; --accent-2:#1749a8; --accent-soft:#dbe9ff;
   --accent-rgb:29,95,214;
 }
+
+/* Two offers (free analyzer + strategy call): a centred 2-column row instead of 2 cells of a 3-column grid. */
+.offer-grid-2{grid-template-columns:repeat(2,1fr);max-width:820px;margin-inline:auto}
+.offer-grid-2 .offer-card .btn{margin-top:auto}
+@media(max-width:820px){.offer-grid-2{grid-template-columns:1fr}}
