@@ -1,18 +1,6 @@
-/* THEME: Softer / feminine — warm, gentle, inviting.
-   Fraunces soft-serif headlines + Mulish body, pale soft purple/lavender
-   on lavender-white, extra-rounded corners, soft purple shadows.
-   Link AFTER styles.css. */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Mulish:wght@400;500;600;700&display=swap');
-
+/* Rob Weinberg: professional theme (styles.css defaults) with his blue accent,
+   matching the site that was live in GHL. Link AFTER styles.css. */
 :root{
-  --bg:#fcfaff; --bg-alt:#f4effa; --ink:#2c2733; --ink-soft:#5a5364;
-  --muted:#6f6878; --line:#ece2f6;
-  --accent:#9d80c7; --accent-2:#7c5fa6; --accent-soft:#efe9f8;
-  --card:#ffffff; --radius:22px; --radius-lg:24px;
-  --shadow:0 10px 26px rgba(157,128,199,.16);
-  --accent-rgb:157,128,199;
-  --font-display:'Fraunces',Georgia,'Times New Roman',serif;
-  --font-body:'Mulish',system-ui,-apple-system,Segoe UI,sans-serif;
-  --btn-radius:999px; --btn-transform:none; --btn-letter-spacing:normal;
-  --eyebrow-spacing:.12em;
+  --accent:#1d5fd6; --accent-2:#1749a8; --accent-soft:#dbe9ff;
+  --accent-rgb:29,95,214;
 }
