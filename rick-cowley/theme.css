@@ -1,0 +1,18 @@
+/* THEME: VysionQuest. Matched to vysionquest.com: warm cream and sand,
+   charcoal text, the site's gold-orange button, Poppins headlines with Inter body.
+   Link AFTER styles.css. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root{
+  --bg:#fbf6ec; --bg-alt:#f2e9da; --ink:#2d2d2d; --ink-soft:#454545;
+  --muted:#6b6459; --line:#e3d8c5;
+  --accent:#d98e04; --accent-2:#b37503; --accent-soft:#f7e6c4;
+  --card:#fffdf8; --radius:10px; --radius-lg:14px;
+  --shadow:0 2px 18px rgba(80,60,20,.10);
+  --accent-rgb:217,142,4;
+  --font-display:'Poppins',system-ui,-apple-system,Segoe UI,sans-serif;
+  --font-body:'Inter',system-ui,-apple-system,Segoe UI,sans-serif;
+  --btn-radius:6px; --btn-transform:none; --btn-letter-spacing:.01em;
+  --eyebrow-spacing:.18em;
+  --vq-blue:#0064a5;
+}
