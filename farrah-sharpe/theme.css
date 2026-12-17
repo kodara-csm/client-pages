@@ -1,0 +1,51 @@
+/* THEME: Farrah Sharpe / The Sacred Journey Within.
+   Farrah's brief (Pylon #1856, 2026-12-17): violets, lavenders, purples and golds; sacred geometry
+   (Flower of Life, Sri Yantra); mystical, divine feminine, cosmic, but clean, high-class, light and ethereal.
+   Libre Baskerville headlines + Poppins body. Link AFTER styles.css. */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600&display=swap');
+
+:root{
+  --bg:#fcfaff; --bg-alt:#f3edfa; --ink:#2b2040; --ink-soft:#4c3f66;
+  --muted:#6f6488; --line:#e4d9f1;
+  --accent:#6c4fa3; --accent-2:#563d88; --accent-soft:#efe6fb;
+  --gold:#b99a52; --gold-ink:#86692a;
+  --card:#ffffff; --radius:20px; --radius-lg:24px;
+  --shadow:0 12px 30px rgba(108,79,163,.13);
+  --accent-rgb:108,79,163;
+  --font-display:'Libre Baskerville',Georgia,'Times New Roman',serif;
+  --font-body:'Poppins',system-ui,-apple-system,Segoe UI,sans-serif;
+  --btn-radius:999px; --btn-transform:none; --btn-letter-spacing:normal;
+  --eyebrow-spacing:.16em;
+  /* Flower of Life (seed + outer rings) and a simple Sri Yantra, gold line art */
+  --flower:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23b99a52' stroke-width='.45'%3E%3Ccircle cx='50' cy='50' r='16'/%3E%3Ccircle cx='66' cy='50' r='16'/%3E%3Ccircle cx='34' cy='50' r='16'/%3E%3Ccircle cx='58' cy='63.86' r='16'/%3E%3Ccircle cx='42' cy='63.86' r='16'/%3E%3Ccircle cx='58' cy='36.14' r='16'/%3E%3Ccircle cx='42' cy='36.14' r='16'/%3E%3Ccircle cx='50' cy='50' r='32.5'/%3E%3Ccircle cx='50' cy='50' r='34'/%3E%3C/svg%3E");
+  --yantra:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23b99a52' stroke-width='.45'%3E%3Ccircle cx='50' cy='50' r='46'/%3E%3Ccircle cx='50' cy='50' r='43.5'/%3E%3Ccircle cx='50' cy='50' r='34'/%3E%3Cpath d='M50 17 L79 66 L21 66 Z'/%3E%3Cpath d='M50 83 L79 34 L21 34 Z'/%3E%3Cpath d='M50 27 L71 62 L29 62 Z'/%3E%3Cpath d='M50 73 L71 38 L29 38 Z'/%3E%3Cpath d='M50 37 L62 57 L38 57 Z'/%3E%3Cpath d='M50 63 L62 43 L38 43 Z'/%3E%3Ccircle cx='50' cy='50' r='1.6' fill='%23b99a52'/%3E%3C/svg%3E");
+}
+
+body{background:var(--bg)}
+h1,h2,h3,.display{color:var(--ink)}
+.eyebrow,.offer-card .price-eyebrow{color:var(--gold-ink)}
+
+/* soft cosmic light behind the hero, Flower of Life drifting behind the portrait */
+.hero{position:relative;overflow:hidden;
+  background:radial-gradient(60% 70% at 85% 20%,rgba(185,154,82,.10),transparent 60%),
+             radial-gradient(70% 80% at 10% 0%,rgba(108,79,163,.10),transparent 65%),var(--bg)}
+.hero::before{content:"";position:absolute;width:640px;height:640px;right:-120px;top:50%;transform:translateY(-50%);
+  background:var(--flower) center/contain no-repeat;opacity:.55;pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero .portrait{border:1px solid rgba(185,154,82,.7)}
+
+.letter blockquote{border-left-color:var(--gold)}
+
+/* gold hairline on cards */
+.offer-card{border-top:2px solid var(--gold)}
+
+/* closing section: lavender to violet light with a Sri Yantra watermark */
+.final{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--bg-alt) 0%,#e7dcf6 100%)}
+.final::before{content:"";position:absolute;width:560px;height:560px;left:50%;top:50%;transform:translate(-50%,-50%);
+  background:var(--yantra) center/contain no-repeat;opacity:.22;pointer-events:none}
+.final .container{position:relative;z-index:1}
+
+@media (max-width:860px){
+  .hero::before{width:440px;height:440px;right:-170px;top:auto;bottom:-60px;transform:none;opacity:.4}
+  .final::before{width:420px;height:420px}
+}
