@@ -155,17 +155,12 @@
 <!-- 7. Sign-up form -->
 <section class="vq-form-wrap" id="start">
   <div class="container">
-    <form class="vq-form" id="vq-form">
+    <div class="vq-form">
       <h2 class="display">Start The Wake-Up Call</h2>
-      <label for="vq-name">First name</label>
-      <input id="vq-name" name="first_name" type="text" autocomplete="given-name" required />
-      <label for="vq-email">Email</label>
-      <input id="vq-email" name="email" type="email" autocomplete="email" required />
       <div class="vq-under">We'll email you a link to create your free account and begin your Wake-Up Call. No payment, no card.</div>
-      <button type="submit" class="btn btn-accent btn-large">Send me my link</button>
+      <iframe src="https://link.contentcreatormachine.com/widget/form/Im1GyEaGyxuyMnLKFLh7" id="inline-Im1GyEaGyxuyMnLKFLh7" title="The Wake-Up Call" style="display:block;width:100%;height:330px;border:none;margin:14px 0 6px" data-layout="{'id':'INLINE'}" data-form-name="The Wake-Up Call" data-form-id="Im1GyEaGyxuyMnLKFLh7" data-height="330"></iframe>
       <div class="vq-under">By continuing, you get free access to The Wake-Up Call and agree that VysionQuest can contact you about it.</div>
-      <div class="vq-note" id="vq-note">Preview only: this form connects to The Wake-Up Call before launch.</div>
-    </form>
+    </div>
   </div>
 </section>
 
@@ -206,9 +201,8 @@
 
 </main>
 </div>
+<script src="https://link.contentcreatormachine.com/js/form_embed.js"></script>
 <script>
-// preview: the form is not wired to The Wake-Up Call yet
-document.getElementById("vq-form").addEventListener("submit",function(e){e.preventDefault();document.getElementById("vq-note").style.display="block"});
 // tell the GHL page how tall we are, so its iframe has no inner scrollbar
 (function(){var w=document.querySelector("[data-kodara-page]");function s(){parent.postMessage({kodaraPageHeight:Math.ceil(w.getBoundingClientRect().height)},"*")}
 addEventListener("load",s);addEventListener("resize",s);new ResizeObserver(s).observe(w);
